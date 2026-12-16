@@ -160,7 +160,7 @@ router.post("/verify", async (c) => {
 	// Look up portal user
 	const user = await lookupPortalUser(email, c.env);
 	if (!user) {
-		return c.json({ error: "No portal access found for this email address. Contact support@packetfusion.com for help." }, 403);
+		return c.json({ error: "No portal access found for this email address. Please call support at 925-701-2020 for help." }, 403);
 	}
 
 	// Create session
